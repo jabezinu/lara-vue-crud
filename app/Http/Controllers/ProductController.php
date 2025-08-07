@@ -11,4 +11,8 @@ class ProductController extends Controller
         return Inertia::render('products/Index', []);
     }
 
+    public function create(){
+        return Inertia::render('products/Create', []);
+    }
+
 }
